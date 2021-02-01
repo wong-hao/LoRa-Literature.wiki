@@ -1,8 +1,8 @@
-url_source: https://onedrive.gimhoy.com/sharepoint/aHR0cHM6Ly9zZXVlZHVjbjEtbXkuc2hhcmVwb2ludC5jb20vOmI6L2cvcGVyc29uYWwvMjIwMjA0NjAxX3NldV9lZHVfY24vRWRlckJlQ2dDV1JEdENmOUF1aWJiUlFCREJ1QW1rWDIwM0JtdUV6WEhWTUpxQT9lPVhJTGZSQw==.mp3
+url_source: https://github.com/wong-hao/LoRa-Literature/blob/main/reported/Multiple%20Access/1/DyLoRa%20Towards%20Energy%20Ef%EF%AC%81cient%20Dynamic%20LoRa%20Transmission%20Control.pdf
 
-url_slides: https://onedrive.gimhoy.com/sharepoint/aHR0cHM6Ly9zZXVlZHVjbjEtbXkuc2hhcmVwb2ludC5jb20vOmI6L2cvcGVyc29uYWwvMjIwMjA0NjAxX3NldV9lZHVfY24vRWNxU3VvYXg1R2xFdE1Jc2kwNzZXSVFCcHR1aTVnT0xFVVBBUmdtbFdVYUNRdz9lPTA1QXFjYg==.mp3
+url_slides: https://github.com/wong-hao/LoRa-Literature/blob/main/reported/Multiple%20Access/1/Presentation%20(chinese%20).pdf
 
-url_video: "https://onedrive.gimhoy.com/sharepoint/aHR0cHM6Ly9zZXVlZHVjbjEtbXkuc2hhcmVwb2ludC5jb20vOnY6L2cvcGVyc29uYWwvMjIwMjA0NjAxX3NldV9lZHVfY24vRVZRc1pXX1BHMVpEbmx1QkZTRGpubGtCSWdQY3M0VE51M0o5SDV1MnZzeFpYUT9lPVhwVFkyQw==.mp3"
+url_video: 已录像
 
 ### 1 问题
 - [x] TTN[2]

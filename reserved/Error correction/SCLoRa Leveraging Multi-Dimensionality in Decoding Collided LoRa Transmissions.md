@@ -1,4 +1,4 @@
-url_source: https://onedrive.gimhoy.com/sharepoint/aHR0cHM6Ly9zZXVlZHVjbjEtbXkuc2hhcmVwb2ludC5jb20vOmI6L2cvcGVyc29uYWwvMjIwMjA0NjAxX3NldV9lZHVfY24vRVdGYnVIUlBydUpDcXRQWUE4X0E3NFFCUmdNWHhxdTN3dFhJYnNMN0tmc2lwdz9lPXV4ekwwZw==.mp3
+url_source: https://github.com/wong-hao/LoRa-Literature/blob/main/reserved/Error%20correction/2/SCLoRa%20Leveraging%20Multi-Dimensionality%20in%20Decoding%20Collided%20LoRa%20Transmissions.pdf
 
 ### 1 问题
 
@@ -20,7 +20,7 @@ url_source: https://onedrive.gimhoy.com/sharepoint/aHR0cHM6Ly9zZXVlZHVjbjEtbXkuc
 [46′10″](https://www.youtube.com/watch?v=Fnw-Qz6QyLc&feature=youtu.be)
 
 #### 2.2 作者的ppt
-[下载](https://onedrive.gimhoy.com/sharepoint/aHR0cHM6Ly9zZXVlZHVjbjEtbXkuc2hhcmVwb2ludC5jb20vOnA6L2cvcGVyc29uYWwvMjIwMjA0NjAxX3NldV9lZHVfY24vRWNnWW1PV1dLVGxJZ2dpOFMza3kxRGtCS1BYaDZ2R0pOMS1KS1NKY1RiMnFndz9lPVdLd3RCUg==.mp3)
+[下载](https://github.com/wong-hao/LoRa-Literature/blob/main/reserved/Error%20correction/2/s02-3.pptx)
 
 #### 2.3 会议的详情 
 [ICNP 2020](https://icnp20.cs.ucr.edu/program.html#posterdemo)

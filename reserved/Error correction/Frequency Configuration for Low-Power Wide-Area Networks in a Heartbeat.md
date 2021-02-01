@@ -1,4 +1,4 @@
-url_source: https://onedrive.gimhoy.com/sharepoint/aHR0cHM6Ly9zZXVlZHVjbjEtbXkuc2hhcmVwb2ludC5jb20vOmI6L2cvcGVyc29uYWwvMjIwMjA0NjAxX3NldV9lZHVfY24vRVdGYnVIUlBydUpDcXRQWUE4X0E3NFFCUmdNWHhxdTN3dFhJYnNMN0tmc2lwdz9lPXV4ekwwZw==.mp3
+url_source: https://github.com/wong-hao/LoRa-Literature/blob/main/reserved/Error%20correction/1/Frequency%20Configuration%20for%20Low-Power%20Wide-Area%20Networks%20in%20a%20Heartbeat.pdf
 
 ### 1 问题
 

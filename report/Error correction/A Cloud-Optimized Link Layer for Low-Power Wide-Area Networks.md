@@ -2,9 +2,9 @@ url_project: https://wise.ece.cmu.edu/projects/opr.html
 
 url_video: https://www.youtube.com/watch?v=7Yv2q1auvK4
 
-url_source: https://onedrive.gimhoy.com/sharepoint/aHR0cHM6Ly9zZXVlZHVjbjEtbXkuc2hhcmVwb2ludC5jb20vOmI6L2cvcGVyc29uYWwvMjIwMjA0NjAxX3NldV9lZHVfY24vRVRLXzBKYnZYdUJPbmpoYXZYeWZEcndCVEkxZUlPWWY2QjQzTzVwLXFyS0JnQT9lPVp2eXlhOQ==.mp3
+url_source: https://github.com/wong-hao/LoRa-Literature/blob/main/reported/Error%20correction/%E7%AC%AC%E5%9B%9B%E6%AC%A1%E6%B1%87%E6%8A%A5/A%20Cloud-Optimized%20Link%20Layer%20for%20Low-Power%20Wide-Area%20Networks.pdf
 
-url_slides: https://onedrive.gimhoy.com/sharepoint/aHR0cHM6Ly9zZXVlZHVjbjEtbXkuc2hhcmVwb2ludC5jb20vOmI6L2cvcGVyc29uYWwvMjIwMjA0NjAxX3NldV9lZHVfY24vRVgtZ1lOM3BJZnRKbnRYY1ZoX2VESVVCZWFobXRoUXM0NGxkRGFtdm51bzkxdz9lPXp4TWttcQ==.mp3
+url_slides: https://github.com/wong-hao/LoRa-Literature/blob/main/reported/Error%20correction/%E7%AC%AC%E5%9B%9B%E6%AC%A1%E6%B1%87%E6%8A%A5/Presentation%20(chinese%20).pptx
 
 ### 1 问题
 
