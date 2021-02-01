@@ -1,27 +1,3 @@
----
-title: 'A Cloud-Optimized Link Layer for Low-Power Wide-Area Networks'
-subtitle: '第四次汇报'
-summary: 
-authors:
-- admin
-tags:
-categories:
-- Error correction
-date: "2020-07-22T00:00:00Z"
-lastmod: ""
-featured: false
-draft: false
-
-# Featured image
-# To use, add an image named `featured.jpg/png` to your page's folder.
-# Placement options: 1 = Full column width, 2 = Out-set, 3 = Screen-width
-# Focal point options: Smart, Center, TopLeft, Top, TopRight, Left, Right, BottomLeft, Bottom, BottomRight
-image:
-  placement: 2
-  caption: ''
-  focal_point: ""
-  preview_only: false
-
 url_project: https://wise.ece.cmu.edu/projects/opr.html
 
 url_video: https://www.youtube.com/watch?v=7Yv2q1auvK4
@@ -30,14 +6,6 @@ url_source: https://onedrive.gimhoy.com/sharepoint/aHR0cHM6Ly9zZXVlZHVjbjEtbXkuc
 
 url_slides: https://onedrive.gimhoy.com/sharepoint/aHR0cHM6Ly9zZXVlZHVjbjEtbXkuc2hhcmVwb2ludC5jb20vOmI6L2cvcGVyc29uYWwvMjIwMjA0NjAxX3NldV9lZHVfY24vRVgtZ1lOM3BJZnRKbnRYY1ZoX2VESVVCZWFobXRoUXM0NGxkRGFtdm51bzkxdz9lPXp4TWttcQ==.mp3
 
-# Projects (optional).
-#   Associate this post with one or more of your projects.
-#   Simply enter your project's folder or file name without extension.
-#   E.g. `projects = ["internal-project"]` references `content/project/deep-learning/index.md`.
-#   Otherwise, set `projects = []`.
-projects: []
----
-<!--more-->
 ### 1 问题
 
 - [x] 删去一些不要的内容
