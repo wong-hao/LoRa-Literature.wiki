@@ -1,3 +1,5 @@
+url_source: https://onedrive.gimhoy.com/sharepoint/aHR0cHM6Ly9zZXVlZHVjbjEtbXkuc2hhcmVwb2ludC5jb20vOmI6L2cvcGVyc29uYWwvMjIwMjA0NjAxX3NldV9lZHVfY24vRVRIb2JKYTJNRjVQak44Q1RqQkswbHdCQmo1V3NOdTNMczBHVlJ3ZWFzZWZjZz9lPU5rTU1uMA==.mp3
+
 ### 1 问题
 
 - [ ] ADR原理及如何在NS上实现/开启

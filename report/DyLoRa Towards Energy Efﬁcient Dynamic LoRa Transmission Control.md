@@ -1,3 +1,9 @@
+url_source: https://onedrive.gimhoy.com/sharepoint/aHR0cHM6Ly9zZXVlZHVjbjEtbXkuc2hhcmVwb2ludC5jb20vOmI6L2cvcGVyc29uYWwvMjIwMjA0NjAxX3NldV9lZHVfY24vRWRlckJlQ2dDV1JEdENmOUF1aWJiUlFCREJ1QW1rWDIwM0JtdUV6WEhWTUpxQT9lPVhJTGZSQw==.mp3
+
+url_slides: https://onedrive.gimhoy.com/sharepoint/aHR0cHM6Ly9zZXVlZHVjbjEtbXkuc2hhcmVwb2ludC5jb20vOmI6L2cvcGVyc29uYWwvMjIwMjA0NjAxX3NldV9lZHVfY24vRWNxU3VvYXg1R2xFdE1Jc2kwNzZXSVFCcHR1aTVnT0xFVVBBUmdtbFdVYUNRdz9lPTA1QXFjYg==.mp3
+
+url_video: "https://onedrive.gimhoy.com/sharepoint/aHR0cHM6Ly9zZXVlZHVjbjEtbXkuc2hhcmVwb2ludC5jb20vOnY6L2cvcGVyc29uYWwvMjIwMjA0NjAxX3NldV9lZHVfY24vRVZRc1pXX1BHMVpEbmx1QkZTRGpubGtCSWdQY3M0VE51M0o5SDV1MnZzeFpYUT9lPVhwVFkyQw==.mp3"
+
 ### 1 问题
 - [x] TTN[2]
 - [x] 备注：所有页面都写，只有图、公式、算法读；文字性叙述备用
