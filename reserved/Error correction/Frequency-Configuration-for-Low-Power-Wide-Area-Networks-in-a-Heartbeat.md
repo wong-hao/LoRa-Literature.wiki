@@ -9,7 +9,7 @@ url_source: https://github.com/wong-hao/LoRa-Literature/blob/main/reserved/Error
 
 ### 2 源文件
 #### 2.1 阅读的文件
-[点击下载](https://onedrive.gimhoy.com/sharepoint/aHR0cHM6Ly9oaHUyMDE2LW15LnNoYXJlcG9pbnQuY29tLzpiOi9nL3BlcnNvbmFsL3pvbmU5NzEwMTZfaGh1X2VkdV9jbi9FYU1Xd0hUX1ZZcEVyWTBlZFdaOXByZ0J1MWNxTHpDMWdmZlBMUjJjbzBSLXlRP2U9eVl3WENk.mp3)
+[点击下载](https://github.com/wong-hao/LoRa-Literature/blob/main/reserved/Error%20correction/Chime%20Frequency%20Configuration%20for%20Low-Power%20Wide-Area%20Networks%20in%20a%20Heartbeat/Chime%20Frequency%20Configuration%20for%20Low-Power%20Wide-Area%20Networks%20in%20a%20Heartbeat.pdf)
 
 #### 2.2 作者的演讲 
 [点击下载](https://www.usenix.org/conference/nsdi20/presentation/gadre)
