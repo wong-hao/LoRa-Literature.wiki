@@ -16,7 +16,9 @@ url_slides: https://github.com/wong-hao/LoRa-Literature/blob/main/reported/Error
 - [ ] 是PHYpayload吗，如果不是可以只看FRAMEpayload吗
 - [x] [FEC与CRC的区别](https://bbs.csdn.net/topics/80119439)
 - [ ] 怎么禁用FEC的
-- [ ] BCL长什么样，其0-100体现在哪，如何trace RSSI throughout the duration of a packet，是对所有copy都纠错吗
+- [ ] BCL长什么样，其0-100体现在哪
+- [ ] 如何trace RSSI throughout the duration of a packet，是AN1200.21吗
+- [ ] 是对所有copy都纠错吗
 - [ ] LoRaServer[7]
 - [x] focus on upstream packets
 - [x] [no open sourced](https://github.com/OpenChirp/lorawan-service/issues/3#issuecomment-765803005)
