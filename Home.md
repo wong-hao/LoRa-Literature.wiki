@@ -3,10 +3,13 @@
 
 ### 2 Error correction
 与SER、BER有关
+与物理层有关
 与SDR有关
+与硬件有关
 
 ### 3 Multiple Access
-与ADR有关：ADR+、Probing等
+与MAC层有关
+与LoRaWAN中的ADR有关：ADR+、Probing等
 与仿真有关
 
 ### 4 Security
