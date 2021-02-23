@@ -18,5 +18,6 @@
 大多数没有实验，有也很水
 
 ### 5 注意点
-1. 参考文献
-2. 相关工作
+1. References
+2. Citations
+3. Related Works
