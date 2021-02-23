@@ -2,8 +2,8 @@ url_source: https://github.com/wong-hao/LoRa-Literature/blob/main/reserved/Multi
 
 ### 1 问题
 
-- [ ] ADR原理及如何在NS上实现/开启
-- [ ] Base station怎么向device发送NM packet
+- [x] ADR原理及如何在NS上实现/开启
+- [ ] Base station怎么向device发送NM packet / device怎么歌剧其解释调整
 - [x] TTN[11]
 - [x] 美化ppt布局
 - [x] 根据作者演讲和ppt修改自己的ppt
