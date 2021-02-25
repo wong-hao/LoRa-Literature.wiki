@@ -11,8 +11,9 @@ url_slides: https://github.com/wong-hao/LoRa-Literature/blob/main/reported/Error
 - [x] 删去一些不要的内容
 - [x] 可以写稿子，但一定不能按稿念，会对不上
 - [x] Frame Structure和7.2里的安全部分
+- [ ] 如何intercepting mqtt
 - [ ] 如何获得原来的frame，比如获得哪些位置错了
-- [ ] CRC benchmark，获得了错误位后如何具体CRC过滤的
+- [x] CRC benchmark，获得了错误位后如何具体CRC过滤的
 - [ ] 是PHYpayload吗，如果不是可以只看FRAMEpayload吗
 - [x] [FEC与CRC的区别](https://bbs.csdn.net/topics/80119439)
 - [ ] 怎么禁用FEC的
