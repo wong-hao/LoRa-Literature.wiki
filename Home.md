@@ -2,12 +2,14 @@
 提出很多仿真工具
 
 ### 2 Error correction
+关键词: collision 、 parallel
 与SER、BER有关
 与物理层有关
 与SDR有关
 与硬件有关
 
 ### 3 Multiple Access
+关键词: Resource Allocation 、 Parameter control
 与MAC层有关
 与LoRaWAN中的ADR有关：ADR+、Probing等
 与downlink有关
@@ -20,4 +22,5 @@
 ### 5 注意点
 1. References
 2. Citations
-3. Related Works
+3. Related Works:
+   - 与LoRa无关，但在WSN等通用网络里的技术
