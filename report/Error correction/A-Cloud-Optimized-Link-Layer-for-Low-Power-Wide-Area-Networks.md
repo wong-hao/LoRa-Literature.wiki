@@ -16,6 +16,8 @@ url_slides: https://github.com/wong-hao/LoRa-Literature/blob/main/reported/Error
   - https://iotbytes.wordpress.com/capturing-and-analysing-mqtt-packets/
 - [ ] 如何获得原来的frame，比如获得哪些位置错了
 - [x] CRC benchmark，获得了错误位后如何具体CRC过滤的
+- [ ] 使用的什么CRC算法，是网关代码还是网上代码
+- [ ] 进行两网关实验，打印出两个crc对比
 - [ ] 是PHYpayload吗，如果不是可以只看FRAMEpayload吗
 - [x] [FEC与CRC的区别](https://bbs.csdn.net/topics/80119439)
 - [ ] 怎么禁用FEC的
