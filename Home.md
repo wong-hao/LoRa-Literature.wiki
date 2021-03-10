@@ -8,7 +8,7 @@
 与SDR有关
 与硬件有关
 
-### 3 Multiple Access
+### 3 Channel Coordination \ Resource Allocation
 关键词: Resource Allocation 、 Parameter control
 与MAC层有关
 与LoRaWAN中的ADR有关：ADR+、Probing等
