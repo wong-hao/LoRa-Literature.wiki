@@ -9,7 +9,7 @@
 与硬件有关
 
 ### 3 Channel Coordination \ Resource Allocation
-关键词: Resource Allocation 、 Parameter control
+关键词: Resource Allocation 、 Parameter control 、Runtime
 与MAC层有关
 与LoRaWAN中的ADR有关：ADR+、Probing等
 与downlink有关
