@@ -11,16 +11,18 @@ url_slides: https://github.com/wong-hao/LoRa-Literature/blob/main/reported/Error
 - [x] 删去一些不要的内容
 - [x] 可以写稿子，但一定不能按稿念，会对不上
 - [x] Frame Structure和7.2里的安全部分
-- [ ] 如何intercepting mqtt
+- [ ] 如何intercepting mqtt:
+  - https://blog.nviso.eu/2020/07/06/introducing-ioxy-an-open-source-mqtt-intercepting-proxy/
+  - https://iotbytes.wordpress.com/capturing-and-analysing-mqtt-packets/
 - [ ] 如何获得原来的frame，比如获得哪些位置错了
 - [x] CRC benchmark，获得了错误位后如何具体CRC过滤的
 - [ ] 是PHYpayload吗，如果不是可以只看FRAMEpayload吗
 - [x] [FEC与CRC的区别](https://bbs.csdn.net/topics/80119439)
 - [ ] 怎么禁用FEC的
 - [ ] BCL长什么样，其0-100体现在哪
-- [ ] 如何trace RSSI throughout the duration of a packet，是AN1200.21吗
-- [ ] 是对所有copy都纠错吗
-- [ ] LoRaServer[7]
+- [x] 如何trace RSSI throughout the duration of a packet，是AN1200.21吗
+- [x] 是对所有copy都纠错吗: 相关纠错论文说随机选一个或根据RSSI选一个最好的
+- [x] LoRaServer[7]
 - [x] focus on upstream packets
 - [x] [no open sourced](https://github.com/OpenChirp/lorawan-service/issues/3#issuecomment-765803005)
 
