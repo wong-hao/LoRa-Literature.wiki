@@ -9,11 +9,16 @@
 与硬件有关
 
 ### 3 Channel Coordination \ Resource Allocation
-关键词: Resource Allocation 、 Parameter control 、Runtime
+关键词: Resource Allocation 、 Parameter control 、Runtime、Energy effiency
 与MAC层有关
 与LoRaWAN中的ADR有关：ADR+、Probing等
 与downlink有关
 与数学模型、仿真有关
+实现的有:
+- Runtime Control of LoRa Spreading Factor for Campus Shuttle Monitoring
+- DyLoRa: Towards Energy Efficient Dynamic LoRa Transmission Control 
+- Enhanced ADR for LoRaWAN networks with mobility
+- Long-Lived LoRa: Prolonging the Lifetime of a LoRa Network
 
 ### 4 Security
 与LoRaWAN有关: 入网、秘钥等
