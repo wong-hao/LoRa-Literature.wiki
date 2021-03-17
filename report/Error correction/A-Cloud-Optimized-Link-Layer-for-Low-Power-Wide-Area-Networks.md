@@ -12,12 +12,13 @@ url_slides: https://github.com/wong-hao/LoRa-Literature/blob/main/reported/Error
 - [x] 可以写稿子，但一定不能按稿念，会对不上
 - [x] Frame Structure和7.2里的安全部分
 - [ ] 如何intercepting mqtt:
+  - 是否能移植为socket通信过程
   - https://blog.nviso.eu/2020/07/06/introducing-ioxy-an-open-source-mqtt-intercepting-proxy/
   - https://iotbytes.wordpress.com/capturing-and-analysing-mqtt-packets/
 - [ ] 如何获得原来的frame，比如获得哪些位置错了
 - [x] CRC benchmark，获得了错误位后如何具体CRC过滤的
-- [ ] 使用的什么CRC算法，是网关代码还是网上代码
-- [ ] 进行两网关实验，打印出两个crc对比
+- [ ] 使用的什么CRC算法，网关纠错能否移植到中间服务器
+- [x] 进行两网关实验，打印出两个crc对比
 - [ ] 是PHYpayload吗，如果不是可以只看FRAMEpayload吗
 - [x] [FEC与CRC的区别](https://bbs.csdn.net/topics/80119439)
 - [ ] 怎么禁用FEC的
