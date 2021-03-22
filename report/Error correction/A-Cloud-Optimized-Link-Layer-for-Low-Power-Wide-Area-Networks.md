@@ -11,11 +11,11 @@ url_slides: https://github.com/wong-hao/LoRa-Literature/blob/main/reported/Error
 - [x] 删去一些不要的内容
 - [x] 可以写稿子，但一定不能按稿念，会对不上
 - [x] Frame Structure和7.2里的安全部分
-- [ ] 通信过程:
+- [ ] MQTT:
   - mqtt是截获还是转发
-  - mqtt是否能移植为socket通信过程
   - https://blog.nviso.eu/2020/07/06/introducing-ioxy-an-open-source-mqtt-intercepting-proxy/
   - https://iotbytes.wordpress.com/capturing-and-analysing-mqtt-packets/
+- [ ] 是否需要数据库
 - [ ] 如何获得原来的frame，比如获得哪些位置错了
 - [x] CRC benchmark，获得了错误位后如何具体CRC过滤的
 - [ ] 使用的什么CRC算法，网关纠错能否移植到中间服务器
