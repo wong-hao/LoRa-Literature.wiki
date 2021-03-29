@@ -16,11 +16,11 @@ url_slides: https://github.com/wong-hao/LoRa-Literature/blob/main/reported/Error
   - https://blog.nviso.eu/2020/07/06/introducing-ioxy-an-open-source-mqtt-intercepting-proxy/
   - https://iotbytes.wordpress.com/capturing-and-analysing-mqtt-packets/
 - [ ] 是否需要数据库
-- [ ] 如何获得原来的frame，比如获得哪些位置错了
+- [x] 如何获得原来的frame，比如获得哪些位置错了
 - [x] CRC benchmark，获得了错误位后如何具体CRC过滤的
-- [ ] 使用的什么CRC算法，网关纠错能否移植到中间服务器
+- [x] 使用的什么CRC算法，网关纠错能否移植到中间服务器
 - [x] 进行两网关实验，打印出两个crc对比
-- [ ] 是PHYpayload吗，如果不是可以只看FRAMEpayload吗
+- [x] 是PHYpayload吗，如果不是可以只看FRAMEpayload吗
 - [x] [FEC与CRC的区别](https://bbs.csdn.net/topics/80119439)
 - [ ] 怎么禁用FEC的
 - [ ] BCL长什么样，其0-100体现在哪
