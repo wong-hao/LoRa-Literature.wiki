@@ -21,6 +21,14 @@
 - Enhanced ADR for LoRaWAN networks with mobility
 - Long-Lived LoRa: Prolonging the Lifetime of a LoRa Network
 
+Proposal of Adaptive Data Rate Algorithm for LoRaWAN-based Infrastructure: 纯ADR改进
+Power and spreading factor control in low power wide area networks: collusion、channel
+A Novel Collision-Aware Adaptive Data Rate Algorithm for LoRaWAN Networks: collusion、Nbtrans
+High Reliability in LoRaWAN：Nbtrans
+
+具体方法涉及到信道建模 (高斯白噪声AGWN、瑞利Rayleigh衰落)，判断条件有sensitivity(SNR、Receive power)、capture effect
+少部分涉及到nbtrans参数
+
 ### 4 Security
 与LoRaWAN有关: 入网、秘钥等
 大多数没有实验，有也很水
