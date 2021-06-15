@@ -21,10 +21,13 @@
 - Enhanced ADR for LoRaWAN networks with mobility
 - Long-Lived LoRa: Prolonging the Lifetime of a LoRa Network
 
+Poster: A Fair Adaptive Data Rate Algorithm for LoRaWAN: SF
 Proposal of Adaptive Data Rate Algorithm for LoRaWAN-based Infrastructure: 纯ADR改进
 Power and spreading factor control in low power wide area networks: collusion、channel
 A Novel Collision-Aware Adaptive Data Rate Algorithm for LoRaWAN Networks: collusion、Nbtrans
 High Reliability in LoRaWAN：Nbtrans
+Towards Energy-Fairness in LoRa Networks: collusion、channel、muti-GW、energy model
+Modeling Communication Reliability in LoRa Networks with Device-level Accuracy: collusion、muti-GW
 
 具体方法涉及到信道建模 (高斯白噪声AGWN、瑞利Rayleigh衰落)，判断条件有sensitivity(SNR、Receive power)、capture effect
 少部分涉及到nbtrans参数
