@@ -7,13 +7,18 @@
 与物理层有关
 与SDR有关
 与硬件有关
-应用层Dare: 节点额外编码
+1. LoRa相关: 
+   - Dare (应用层): 节点额外编码、path model、ARQ
 
+2. LoRa无关(无线通信):
+3. 信道建模: Gilbert-Elliot model (Burst error model)、Frame erasure channel、Bit Binary symmetric channel
+   - 
 ### 3 Channel Coordination \ Resource Allocation
-关键词: Resource Allocation 、 Parameter control 、Runtime、Energy effiency、Schedule
-设计MAC层的暂不考虑：
+1. 关键词: Resource Allocation 、 Parameter control 、Runtime、Energy effiency、Schedule
+2. Non-lorawan: (自主设计MAC层的暂不考虑)：
 - Improving Reliability and Scalability of LoRaWANs Through Lightweight Scheduling: Energy model、confirmed message(retransmission)
 - RT-LoRa: A Medium Access Strategy to Support Real-Time Flows Over LoRa-Based Networks for Industrial IoT Applications
+- Long-Lived LoRa: Prolonging the Lifetime of a LoRa Network: channel、Path model
 与LoRaWAN中的ADR有关：ADR+、Probing等
 与downlink有关
 与数学模型、仿真有关
@@ -23,24 +28,27 @@
 - Enhanced ADR for LoRaWAN networks with mobility
 - Long-Lived LoRa: Prolonging the Lifetime of a LoRa Network
 
-Poster: A Fair Adaptive Data Rate Algorithm for LoRaWAN: SF
-Proposal of Adaptive Data Rate Algorithm for LoRaWAN-based Infrastructure: 纯ADR改进
-Power and spreading factor control in low power wide area networks: collusion、channel
-ADR+: 纯ADR改进、Path model、collusion
-A Novel Collision-Aware Adaptive Data Rate Algorithm for LoRaWAN Networks: collusion、Nbtrans
-High Reliability in LoRaWAN：Nbtrans
-Towards Energy-Fairness in LoRa Networks: collusion、channel、muti-GW、energy model
-Modeling Communication Reliability in LoRa Networks with Device-level Accuracy: collusion、muti-GW
-Long-Lived LoRa: Prolonging the Lifetime of a LoRa Network: channel、Path model
-Evaluating LoRa Energy Efficiency for Adaptive Networks: From Star to Mesh Topologies: Path model、Energy consumption
-Scalability Analysis of Large-Scale LoRaWAN Networks in ns-3: collusion
-Optimal Configuration of LoRa Networks in Smart Cities: collusion、muti-GW、path model、capture effect
-Fair Adaptive Data Rate Allocation and Power: capture effect
-EXPLoRa EXtending the Performance of LoRa by suitable spreading factor allocations: 
+3. 纯ADR改进 (link-level / locally)：
+- ADR+: Path model、collusion
+- Proposal of Adaptive Data Rate Algorithm for LoRaWAN-based Infrastructure:
 
-具体方法涉及到信道建模 (高斯白噪声AGWN、瑞利Rayleigh衰落)，判断条件有sensitivity(SNR、Receive power)、capture effect
+4. Cell-level (region): 
+- Poster: A Fair Adaptive Data Rate Algorithm for LoRaWAN: SF
+- Power and spreading factor control in low power wide area networks: collusion、channel
+- A Novel Collision-Aware Adaptive Data Rate Algorithm for LoRaWAN Networks: collusion、Nbtrans
+- High Reliability in LoRaWAN：Nbtrans
+- Towards Energy-Fairness in LoRa Networks: collusion、channel、muti-GW、energy model
+- Modeling Communication Reliability in LoRa Networks with Device-level Accuracy: collusion、muti-GW
+- Evaluating LoRa Energy Efficiency for Adaptive Networks: From Star to Mesh Topologies: Path model、Energy consumption
+- Scalability Analysis of Large-Scale LoRaWAN Networks in ns-3: collusion
+- Optimal Configuration of LoRa Networks in Smart Cities: collusion、muti-GW、path model、capture effect
+- Fair Adaptive Data Rate Allocation and Power: capture effect、collusion
+- EXPLoRa EXtending the Performance of LoRa by suitable spreading factor allocations: collusion、muti-GW、path model
+
+5. - 启发式算法
+   - 具体方法涉及到信道建模 (高斯白噪声AGWN、瑞利Rayleigh衰落)，判断条件有sensitivity(SNR、Receive power)、capture effect
 少部分涉及到nbtrans参数
-评估时有PER、BER、PDR、EC等简单的，也有EE这种综合的
+   - 评估时有Packet Error Rate、Packet Extraction Rate、Bit Error Rate、Packet Delivery Rate、Energy consumption等简单的，也有Energy Efficiency这种综合的
 
 ### 4 Security
 与LoRaWAN有关: 入网、秘钥等
