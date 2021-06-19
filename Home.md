@@ -7,11 +7,12 @@
 与物理层有关
 与SDR有关
 与硬件有关
-1. LoRa相关: 
+1. LoRa物理层
+2. 纠错码 (Forward Error Correction) 
    - Dare (应用层): 节点额外编码、path model、ARQ
 
-2. LoRa无关(无线通信):
-3. 信道建模: Gilbert-Elliot model (Burst error model)、Frame erasure channel、Bit Binary symmetric channel
+2. 检错码:
+3. 信道建模: Gilbert-Elliot model (Burst error model)、Frame erasure channel、Bit Binary symmetric channel、Friis Free Space model
    - 
 ### 3 Channel Coordination \ Resource Allocation
 1. 关键词: Resource Allocation 、 Parameter control 、Runtime、Energy effiency、Schedule
