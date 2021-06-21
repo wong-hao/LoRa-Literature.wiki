@@ -8,11 +8,17 @@
 与SDR有关
 与硬件有关
 1. LoRa物理层
-2. 纠错码 (Forward Error Correction) 
-   - Dare (应用层): 节点额外编码、path model、ARQ
-
-2. 检错码:
-3. 信道建模: Gilbert-Elliot model (Burst error model)、Frame erasure channel、Bit Binary symmetric channel、Friis Free Space model
+2. 无线通信物理层
+   - PPR Partial Packet Recovery for Wireless Networks: soft decision、HARQ、hamming distance
+3. 无线通信应用层
+   - 纠错码 (Forward Error Correction) 
+     - Dare: 节点额外编码、path model、ARQ、erasure channel
+     - Code Combining-A Maximum-Likelihood Decoding: ARQ、soft decision (weighted packet)、max-likelihood、BSC
+     - Beyond the Bits Cooperative Packet Recovery Using Physical Layer Information: spatial diversity
+   - 检错码: 
+     - Improving Loss Resilience with Multi-Radio Diversity in Wireless Networks: block-based、false positive
+     - Packet mergy
+4. 信道建模: Gilbert-Elliot model (Burst error model)、Frame erasure channel / Bit Binary symmetric channel (BSC)、Friis Free Space model
    - 
 ### 3 Channel Coordination \ Resource Allocation
 1. 关键词: Resource Allocation 、 Parameter control 、Runtime、Energy effiency、Schedule
@@ -39,7 +45,7 @@
 - A Novel Collision-Aware Adaptive Data Rate Algorithm for LoRaWAN Networks: collusion、Nbtrans
 - High Reliability in LoRaWAN：Nbtrans
 - Towards Energy-Fairness in LoRa Networks: collusion、channel、muti-GW、energy model
-- Modeling Communication Reliability in LoRa Networks with Device-level Accuracy: collusion、muti-GW
+- Modeling Communication Reliability in LoRa Networks with Device-level Accuracy: collusion、muti-GW、capture effect、Path model
 - Evaluating LoRa Energy Efficiency for Adaptive Networks: From Star to Mesh Topologies: Path model、Energy consumption
 - Scalability Analysis of Large-Scale LoRaWAN Networks in ns-3: collusion
 - Optimal Configuration of LoRa Networks in Smart Cities: collusion、muti-GW、path model、capture effect
@@ -47,7 +53,7 @@
 - EXPLoRa EXtending the Performance of LoRa by suitable spreading factor allocations: collusion、muti-GW、path model
 
 5. - 启发式算法
-   - 具体方法涉及到信道建模 (高斯白噪声AGWN、瑞利Rayleigh衰落)，判断条件有sensitivity(SNR、Receive power)、capture effect
+   - 具体方法涉及到信道建模 (高斯白噪声AGWN、瑞利Rayleigh fading衰落)，判断条件有sensitivity(SNR、Receive power)、capture effect
 少部分涉及到nbtrans参数
    - 评估时有Packet Error Rate、Packet Extraction Rate、Bit Error Rate、Packet Delivery Rate、Energy consumption等简单的，也有Energy Efficiency这种综合的
 
