@@ -16,8 +16,8 @@
      - Code Combining-A Maximum-Likelihood Decoding: ARQ、soft decision (weighted packet)、max-likelihood、BSC
      - Beyond the Bits Cooperative Packet Recovery Using Physical Layer Information: spatial diversity
    - 检错码: 
-     - Improving Loss Resilience with Multi-Radio Diversity in Wireless Networks: block-based、false positive
-     - Packet mergy
+     - Improving Loss Resilience with Multi-Radio Diversity in Wireless Networks: block-based、false positive、increment crc、HARQ
+     - Packet Combining in Sensor Networks: Cooperative diversity、HARQ、burst error、Linear block code (hamming code)
 4. 信道建模: Gilbert-Elliot model (Burst error model)、Frame erasure channel / Bit Binary symmetric channel (BSC)、Friis Free Space model
    - 
 ### 3 Channel Coordination \ Resource Allocation
