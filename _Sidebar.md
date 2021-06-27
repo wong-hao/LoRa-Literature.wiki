@@ -1,9 +1,9 @@
   * [Home](./Home)
   * Overall
     * Error Correlation
-      * [Intro](./Overall/Error%20Correlation/Intro.md)
+      * [Intro](./Intro)
     * Resource Allocation
-      * [Intro](./Overall/Resource%20Allocation/Intro.md)
+      * [Intro](./Intro)
   * Reported
     * Summary
       * [A Survey on LoRa Networking Research Problems, Current Solutions and Open Issues](./A-Survey-on-LoRa-Networking-Research-Problems-Current-Solutions-and-Open-Issues)
