@@ -41,3 +41,5 @@
    - Packet Delivery Rate
    - Energy consumption等简单的
   - 也有Energy Efficiency这种综合的
+
+### 6 Deprecated
