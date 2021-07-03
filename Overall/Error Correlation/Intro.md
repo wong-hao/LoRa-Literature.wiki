@@ -13,7 +13,6 @@
 6. Chime Frequency Configuration for Low-Power Wide-Area Networks in a Heartbeat
 7. SCLoRa: Leveraging Multi-Dimensionality in Decoding Collided LoRa Transmissions
 8. mLoRa: A Multi-Packet Reception Protocol in LoRa networks
-9. Frequency Configuration for Low-Power Wide-Area Networks in a Heartbeat
 ### 2 无线通信物理层 / pre-detection、post-decoder
 1. PPR Partial Packet Recovery for Wireless Networks: partial、soft decision、HARQ、hamming distance
 2. MRC 
@@ -28,7 +27,8 @@
 7. Fragmentation and Forward Error Correction for LoRaWAN small MTU networks: inter-packet FEC
 8. Augmenting LoRaWAN Performance With Listen Before Talk
 #### 3.2 检错码: 
-1. Combining for cooperative WLANs – A reality check based on prototype measurements:  spatial diversity、relay、Channel
+1. A cloud-optimized link layer for low-power wide-area networks
+2. Combining for cooperative WLANs – A reality check based on prototype measurements:  spatial diversity、relay、Channel
 State Information (CSI)、post-decoder
 2. A Practical Implementation of an Improved Packet Combining Scheme for Wireless Sensor Networks: Cooperative communication、MIMO、transmission power、sensitivity
 3. Practical packet combining for use with cooperative and non-cooperative ARQ schemes in resource-constrained wireless sensor networks: [Majority voting](https://en.wikipedia.org/wiki/Repetition_code) / [Repetition code1](http://www.inference.org.uk/mackay/itprnn/1997/l1/node6.html) = Spread Spectrum / [Repetition code2](https://www.cnblogs.com/henjay724/p/8457391.html)、post-detection、second generator polynomial、tradARQ/tradARQC、adaptive、coding gain/diversity gain、Channel State Information (CSI)

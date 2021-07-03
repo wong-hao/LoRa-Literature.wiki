@@ -4,24 +4,21 @@
 3. Runtime
 4. Energy effiency
 5. Schedule
-6. 非仿真实现的有:
-- Runtime Control of LoRa Spreading Factor for Campus Shuttle Monitoring
-- DyLoRa: Towards Energy Efficient Dynamic LoRa Transmission Control 
-- Enhanced ADR for LoRaWAN networks with mobility
-- Long-Lived LoRa: Prolonging the Lifetime of a LoRa Network
 ### 2 Non-lorawan: (自主设计MAC层的暂不考虑)：
-1. Long-Lived LoRa: Prolonging the Lifetime of a LoRa Network: channel、Path model
+1. Long-Lived LoRa: Prolonging the Lifetime of a LoRa Network: channel、Path model、有实现
 2. Improving Reliability and Scalability of LoRaWANs Through Lightweight Scheduling: Energy model、confirmed message(retransmission)
 3. RT-LoRa: A Medium Access Strategy to Support Real-Time Flows Over LoRa-Based Networks for Industrial IoT Applications: TOA
-4. Leveraging fairness in LoRaWAN: A novel scheduling scheme for collision avoidance
+4. Leveraging fairness in LoRaWAN: A novel scheduling scheme for collision avoidance: TOA
 5. Distributed Queueing-Based Random Access Protocol for LoRa Networks
 6. Contact-Aware Opportunistic Data Forwarding in Disconnected LoRaWAN Mobile Networks
+7. Runtime Control of LoRa Spreading Factor for Campus Shuttle Monitoring: 有实现、带其他ADR
 
 ### 3 纯ADR改进 (link-level / locally)：
-1. ADR+: Path model、collision
-2. Proposal of Adaptive Data Rate Algorithm for LoRaWAN-based Infrastructure
-3. Enhanced ADR for LoRaWAN networks with mobility
-4. LoRa Transmission Parameter Selection: loss rate
+1. DyLoRa: Towards Energy Efficient Dynamic LoRa Transmission Control: 有实现
+2. ADR+: Path model、collision
+3. Proposal of Adaptive Data Rate Algorithm for LoRaWAN-based Infrastructure
+4. Enhanced ADR for LoRaWAN networks with mobility: 有实现
+5. LoRa Transmission Parameter Selection: loss rate
 
 ### 4 Cell-level (region): 
 1. Poster: A Fair Adaptive Data Rate Algorithm for LoRaWAN: SF
