@@ -42,10 +42,7 @@ State Information (CSI)、post-decoder
 11. Selection Diversity Based ARQ Schemes and Their Enhancements Using Packet Combining in a Slow Rayleigh Fading Channel: time diversity、space diversity、Antenna diversity、hard decision、post
 12. Aggressive Packet Combining for Error Control in Wireless Networks: retransmission、bit-by-bit majority
 voting、error control、buffer、bit pattern、probability、Hybrid ARQ
-13. APC-PC Combined Scheme in Gilbert Two State Model: Proposal and Study: ARQ、bit inversion、double bit error、probability、NAK
-14. Adaptive Packet Combining Scheme in Three State Channel Model: ARQ、retransmission、NAK、double error、buffer
-15. Selection Combining-based Packet Combining Schemes for Multipath Diversity System: multi-path、fading channel、flush buffer、probability
-16. Modified Aggressive Packet Combining Scheme with Repetition Code for Throughput Enhancement in High Error Rate Channel: bit-wise majority decision、retransmission
+13.  Adaptive Packet Combining Scheme in Three State Channel Model: ARQ、retransmission、NAK、double error、buffer
 ### 4 信道建模
 1. Gilbert-Elliot model (Burst error model)
 2. - Frame erasure channel
