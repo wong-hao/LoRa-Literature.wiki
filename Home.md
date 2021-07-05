@@ -2,6 +2,6 @@
 
 1. References
 2. Citations
-3. Related Works:
-   - 与LoRa无关，但在WSN等通用网络里的技术
+3. Related Works
+4. 同作者的一系列文章
 

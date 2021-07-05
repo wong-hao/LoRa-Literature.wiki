@@ -43,6 +43,8 @@ State Information (CSI)、post-decoder
 12. Aggressive Packet Combining for Error Control in Wireless Networks: retransmission、bit-by-bit majority
 voting、error control、buffer、bit pattern、probability、Hybrid ARQ
 13.  Adaptive Packet Combining Scheme in Three State Channel Model: ARQ、retransmission、NAK、double error、buffer
+14.  A Combined Technique of SC + MPC + APC to Achieve Higher Error Correction Probability and Throughput Over APC
+and MPC Techniques in a Wireless Network: backward error Correction、buffer、post-reception、hidden error、probability
 ### 4 信道建模
 1. Gilbert-Elliot model (Burst error model)
 2. - Frame erasure channel
