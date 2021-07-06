@@ -27,6 +27,7 @@
 7. Fragmentation and Forward Error Correction for LoRaWAN small MTU networks: inter-packet FEC
 8. Augmenting LoRaWAN Performance With Listen Before Talk
 #### 3.2 检错码: 
+- 传统方法
 1. A cloud-optimized link layer for low-power wide-area networks
 2. Combining for cooperative WLANs – A reality check based on prototype measurements:  spatial diversity、relay、Channel
 State Information (CSI)、post-decoder
@@ -36,17 +37,25 @@ State Information (CSI)、post-decoder
 5. Cooperative Communication in Wireless Networks: MIMO、Ad hoc、diversity、MIMO space-time codes、user-based
 6. Cooperative Diversity in Wireless Networks: Efficient Protocols and Outage Behavior: MIMO、muti-path、fading channels、space diversity、relay channel、Repetition code、Hybrid ARQ
 7. Improving Loss Resilience with Multi-Radio Diversity in Wireless Networks: block-based mergy/combining、false positive、increment crc、HARQ
+
+---
+- 源泉ARQ
 8. An Adaptive ARQ Scheme with Packet Combining for Time Varying Channels: number of transmissions、coding complexity at the transmitter、decoding complexity at the receiver、hard decision decoder、adaptive scheme、transmission efficiency、throughput
-9. Retransmission Error Control with Memory: ARQ (LoRaWAN: Type I HARQ)、FEC、modulo-2 sum、bit-error overlay、pattern of error、burst channel
+9.  Retransmission Error Control with Memory: ARQ (LoRaWAN: Type I HARQ)、FEC、modulo-2 sum、bit-error overlay、pattern of error、burst channel
 10. An ARQ Scheme with Packet Combining: Htype-I hybrid ARQ、type-II hybrid ARQ、double errors、BER、PER、FCS、probability
 11. Selection Diversity Based ARQ Schemes and Their Enhancements Using Packet Combining in a Slow Rayleigh Fading Channel: time diversity、space diversity、Antenna diversity、hard decision、post
+
+---
+- 新方法
 12. Aggressive Packet Combining for Error Control in Wireless Networks: retransmission、bit-by-bit majority
 voting、error control、buffer、bit pattern、probability、Hybrid ARQ
 13.  Adaptive Packet Combining Scheme in Three State Channel Model: ARQ、retransmission、NAK、double error、buffer
 14.  ARQ and Packet Combining with Post-reception Selection Diversity: post-reception、double error、triple error、probability、3-branch diversity system
 15.  Modified Packet Combining using Error Forecasting Decoding To Control Error: BEC、bit wise、double error、probability、pair-wise
 16.  A Combined Technique of SC + MPC + APC to Achieve Higher Error Correction Probability and Throughput Over APC
-and MPC Techniques in a Wireless Network: backward error Correction、buffer、post-reception、hidden error、probability
+and MPC Techniques in a Wireless Network: three branches diversity system (multi-path)、pair-wise、backward error Correction、buffer、half-corrected、post-reception、hidden error、double error、probability
+
+
 ### 4 信道建模
 1. Gilbert-Elliot model (Burst error model)
 2. - Frame erasure channel
