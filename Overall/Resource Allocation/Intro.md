@@ -27,7 +27,7 @@
 4. Fair Adaptive Data Rate Allocation and Power: capture effect、collision
 5. EXPLoRa EXtending the Performance of LoRa by suitable spreading factor allocations: collision、muti-GW、path model
 6. A Novel Collision-Aware Adaptive Data Rate Algorithm for LoRaWAN Networks: collision、Nbtrans
-7. LoRa Channel Characterization for Flexible and High Reliability Adaptive Data Rate in Multiple Gateways Networks：Nbtrans、TOA/b、link budget、GW diversity、ARQ、Macro-diversity、path loss、collision、iid erasure channel、Hamming erasure correction code、asymmetry、time diversity
+7. LoRa Channel Characterization for Flexible and High Reliability Adaptive Data Rate in Multiple Gateways Networks：Nbtrans、TOA/b、link budget、GW diversity、ARQ、Macro-diversity、path loss、collision、iid erasure channel (no collision)、Hamming erasure correction code、asymmetry、time diversity、MAX/MEAN、FER/PER
 8. Towards Energy-Fairness in LoRa Networks: collision、channel、muti-GW、energy model
 9. Modeling Communication Reliability in LoRa Networks with Device-level Accuracy: collision、muti-GW、capture effect、Path model
 10. Evaluating LoRa Energy Efficiency for Adaptive Networks: From Star to Mesh Topologies: Path model、Energy consumption
